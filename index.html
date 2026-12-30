@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download Hermes Hub</title><link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--text:#14213d;--muted:#5d6b82;--line:#e5e8ee;--btn:#18315f}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1a30;--text:#eef2f9;--muted:#a9b6cc;--line:#2b3a58;--btn:#2f5596}}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+main{max-width:560px;margin:auto;padding:40px 20px}
+header{display:flex;gap:14px;align-items:center}
+h1{margin:0;font-size:30px}h2{font-size:19px;margin:32px 0 8px;border-top:1px solid var(--line);padding-top:24px}
+.btn{display:block;text-align:center;background:var(--btn);color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:10px;margin-top:24px;border-bottom:4px solid #d99a31}
+li{margin:8px 0}a{color:inherit}code{border:1px solid var(--line);border-radius:4px;padding:1px 5px}p.note{color:var(--muted)}
+</style></head><body><main>
+<header><img src="icon.png" width="64" height="64" alt="Hermes logo"><h1>Hermes Hub</h1></header>
+<p>A Chrome extension that fills in Google Forms with AI-generated answers.</p>
+<a class="btn" href="hermes-hub.zip" download>Download Hermes Hub</a>
+<h2>What you need</h2>
+<ul><li>Google Chrome on a computer. It does not work on phones.</li>
+<li>An email address.</li>
+<li>Your own AI API key. You can <a href="https://console.groq.com/keys" target="_blank" rel="noopener">get a free one from Groq</a>.</li></ul>
+<h2>Install it</h2>
+<ol><li>Unzip the download. Keep the folder, because Chrome runs the extension from it.</li>
+<li>Type <code>chrome://extensions</code> in Chrome’s address bar.</li>
+<li>Turn on <b>Developer mode</b> (top right).</li>
+<li>Click <b>Load unpacked</b> and choose the <code>hermes-hub</code> folder that contains <code>manifest.json</code>.</li></ol>
+<h2>Start using it</h2>
+<ol><li>Click the Hermes Hub icon and create an account. Confirm your email if asked.</li>
+<li>Create your emergency code. It signs you in if you forget your password.</li>
+<li>Paste your API key and click <b>Save settings</b>.</li>
+<li>Open a Google Form, refresh the page, then click <b>Solve active Google Form</b> or press <code>Ctrl+Shift+Y</code>.</li></ol>
+<h2>Before you use it</h2>
+<p class="note">AI answers can be wrong, so check them before you submit. Don’t use it on tests or assignments where AI help isn’t allowed.</p>
+<p class="note">Form questions are sent to the AI provider you choose. Your API key is saved to your account, and the person who runs Hermes Hub can see it in the database.</p>
+</main></body></html>
